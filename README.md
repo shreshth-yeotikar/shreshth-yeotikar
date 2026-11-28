@@ -1,6 +1,5 @@
 <div align="center">
 
-<!-- Animated Terminal Typing Header -->
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF9D&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Shreshth+Yeotikar+%F0%9F%91%8B;Diploma+CS+Student+%7C+Aspiring+AppSec+Dev;Building+Web+Apps+%26+Security+Automation" alt="Typing SVG" />
 </a>
@@ -69,7 +68,7 @@ goal: "Build secure software—and automate finding flaws in it."
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:krishnayeotikar2@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shreshth-yeotikar)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shreshth-yeotikar)
 <!-- Uncomment once you add your links:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-USERNAME)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/YOUR-USERNAME)
 -->
