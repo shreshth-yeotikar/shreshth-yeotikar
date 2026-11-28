@@ -9,7 +9,7 @@
 
 ---
 
-### `$ whoami`
+### `$ who am i?`
 
 ```yaml
 name: Shreshth Yeotikar
