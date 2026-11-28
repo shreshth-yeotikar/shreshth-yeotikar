@@ -42,8 +42,8 @@ goal: "Build secure software—and automate finding flaws in it."
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Kali Linux](https://shields.io)
-![Windows 11](https://shields.io)
+![Kali Linux](./assets/kali.png)
+![Windows 11](./assets/windows.png)
 
 ---
 
