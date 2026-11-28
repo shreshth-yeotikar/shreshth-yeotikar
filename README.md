@@ -1,9 +1,7 @@
 <div align="center">
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF9D&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Shreshth+Yeotikar+%F0%9F%91%8B;Diploma+CS+Student+%7C+Aspiring+AppSec+Dev;Building+Web+Apps+%26+Security+Automation" alt="Typing SVG" />
-</a>
-
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF9D&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Shreshth+Yeotikar+%F0%9F%91%8B;Diploma+CS+Student+%7C+Aspiring+AppSec+Dev;Building+Web+Apps+%26+Security+Automation" alt="Typing SVG" />
+  </a>
 </div>
 
 ---
@@ -29,7 +27,6 @@ goal: "Build secure software—and automate finding flaws in it."
 ### 🛠️ Tech Stack & Tools
 
 **Languages**
-
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -38,12 +35,11 @@ goal: "Build secure software—and automate finding flaws in it."
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 **Tools & Platforms**
-
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Kali Linux](./assets/kali.png)
-![Windows 11](./assets/windows.png)
+![Kali Linux](https://shields.io)
+![Windows 11](https://shields.io)
 
 ---
 
@@ -59,7 +55,7 @@ goal: "Build secure software—and automate finding flaws in it."
 ### 📊 GitHub Activity
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=shreshth-yeotikar&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&hide=prs,issues,contribs" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=shreshth-yeotikar&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&hide=prs,issues,contribs" alt="GitHub Stats" />
 </div>
 
 ---
@@ -69,6 +65,3 @@ goal: "Build secure software—and automate finding flaws in it."
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:krishnayeotikar2@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shreshth-yeotikar)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shreshth-yeotikar)
-<!-- Uncomment once you add your links:
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/YOUR-USERNAME)
--->
