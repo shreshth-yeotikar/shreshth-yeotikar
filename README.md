@@ -58,8 +58,7 @@ goal: "Build secure software—and automate finding flaws in it."
 ### 📊 GitHub Activity
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=shreshth-yeotikar&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreshth-yeotikar&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=shreshth-yeotikar&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&hide=prs,issues,contribs" />
 </div>
 
 ---
