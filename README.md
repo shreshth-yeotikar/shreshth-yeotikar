@@ -2,7 +2,7 @@
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF9D&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Shreshth+Yeotikar+%F0%9F%91%8B;Diploma+CS+Student+%7C+Aspiring+AppSec+Dev;Building+Web+Apps+%26+Security+Automation" alt="Typing SVG" />
 </a>
-<center/>
+</center>
 
 <h3 align="center">
   Application Security • Full-Stack Dev • Automation
