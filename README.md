@@ -1,40 +1,40 @@
- <div align="center">
+<div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF9D&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Shreshth+Yeotikar+%F0%9F%91%8B;Diploma+CS+Student+%7C+Aspiring+AppSec+Developer;Building+Web+Apps+%26+Security+Automation" alt="Typing SVG" />
+    <img src="https://demolab.com" alt="Typing SVG" />
   </a>
 </div>
 
 <h3 align="center">
-  Application Security | Full-Stack Development | Automation
+  Application Security • Full-Stack Dev • Automation
 </h3>
 
 ---
 
-### `$ who am i?`
+### `$ whoami`
 
 ```yaml
 name: Shreshth Yeotikar
 education: Diploma in Computer Science
 
-interests:
+focus:
   - Application Security (AppSec)
   - Security Automation
   - Full-Stack Web Development
 
-currently_learning:
-  - Python for Security & Automation
-  - Advanced JavaScript
-  - OWASP Top 10
-  - AI / LLM-assisted Code Analysis
+learning_right_now:
+  - Python scripting for security & automation
+  - Modern JavaScript
+  - OWASP Top 10 vulnerabilities
+  - Using LLMs for code analysis
 
-goal: "Build secure software and automate finding vulnerabilities."
+goal: "Write cleaner web apps and build tools that catch bugs early."
 ```
 
 ---
 
-### 🛠️ Tech Stack & Technologies
+### Tech Stack
 
-**💻 Programming Languages**
+**Languages**
 
 <p>
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
@@ -45,7 +45,7 @@ goal: "Build secure software and automate finding vulnerabilities."
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 </p>
 
-**⚙️ Tools & Platforms**
+**Tools**
 
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
@@ -53,7 +53,7 @@ goal: "Build secure software and automate finding vulnerabilities."
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 </p>
 
-**🖥️ Operating Systems**
+**OS**
 
 <p>
   <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
@@ -62,17 +62,17 @@ goal: "Build secure software and automate finding vulnerabilities."
 
 ---
 
-### 🚀 What I'm Currently Working On
+### What I'm Working On
 
-- 🔐 Exploring Application Security and understanding common web vulnerabilities.
-- 🐍 Developing Python scripts for automation and security-related tasks.
-- 🌐 Building web projects using JavaScript, HTML, and CSS.
-- 🧠 Exploring AI-assisted code analysis and vulnerability detection.
-- 🤝 Open to collaborating on web development, automation, and beginner-friendly security projects.
+- Digging into **Application Security** and practicing how common web vulnerabilities work under the hood.
+- Writing **Python scripts** to automate repetitive tasks and basic security checks.
+- Building full-stack side projects with **JavaScript, HTML, and CSS**.
+- Experimenting with **AI-assisted code review** to spot vulnerabilities faster.
+- Always open to collaborating on web apps, CLI tools, or beginner-friendly security projects.
 
 ---
 
-### 📊 GitHub Statistics
+### GitHub Stats
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=shreshth-yeotikar&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&hide=prs,issues,contribs" alt="GitHub Statistics" />
@@ -80,7 +80,7 @@ goal: "Build secure software and automate finding vulnerabilities."
 
 ---
 
-### 🌐 Connect With Me
+### Reach Out
 
 <div align="center">
   <a href="mailto:krishnayeotikar2@gmail.com">
@@ -94,8 +94,3 @@ goal: "Build secure software and automate finding vulnerabilities."
   </a>
 </div>
 
----
-
-<div align="center">
-  <i>"Building today. Securing tomorrow."</i>
-</div>
